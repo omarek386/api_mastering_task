@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=210&section=header&text=API%20Mastering%20Task&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Flutter%20REST%20API%20Integration%20%E2%80%A2%20Dio%20%E2%80%A2%20BLoC%20Cubit&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="API Mastering Task Header" />
+  <img src="assets/banner.svg" width="100%" alt="API Mastering Task Header" />
 </p>
 
 <p align="center">
@@ -293,5 +293,5 @@ Read the complete findings, line references, and labeled recommendations in **[`
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=120&section=footer&text=Omar%20Khalifa%20%E2%80%A2%20API%20Mastering%20Task&fontSize=15&fontColor=FFFFFF&fontAlignY=72" width="100%" alt="Footer" />
+  <img src="assets/footer.svg" width="100%" alt="Footer" />
 </p>
